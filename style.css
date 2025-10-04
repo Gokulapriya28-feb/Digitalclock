@@ -1,0 +1,23 @@
+body{
+    background-color: #181818;
+    color: white;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    margin: 0;
+}
+.clock-container{
+    background-color: beige;
+    padding: 40px;
+    color: blue;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+#clock{
+    color: #61dafb;
+    font-family: 'Roboto mono',monospace;
+    font-size: 4rem;
+    letter-spacing: 3px;
+    text-align: center;
+}
